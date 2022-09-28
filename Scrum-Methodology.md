@@ -3,10 +3,11 @@ Welcome to the **Scrum Methodology homepage**!
 Here yo can find a sumary of the scrum events happening in the project and the links to the different events.
 
 **Table of contents:**
-1. Sprints summary
-2. Sprint plannings
-3. Sprint retrospectives
-4. Sprint reviews
+
+1. [Sprints summary](https://github.com/JoanPalau/lo-mercat/wiki/Scrum-Methodology#1-sprints-summary)
+2. [Sprint plannings](https://github.com/JoanPalau/lo-mercat/wiki/Scrum-Methodology#1-sprint-plannings)
+3. [Sprint retrospectives](https://github.com/JoanPalau/lo-mercat/wiki/Scrum-Methodology#1-sprint-retrospectives)
+4. [Sprint reviews](https://github.com/JoanPalau/lo-mercat/wiki/Scrum-Methodology#1-sprint-reviews)
 
 ***
 
