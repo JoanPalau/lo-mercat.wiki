@@ -2,6 +2,8 @@ Welcome to the **Scrum Methodology homepage**!
 
 Here yo can find a sumary of the scrum events happening in the project and the links to the different events.
 
+![scrum methodology diagram](https://github.com/JoanPalau/lo-mercat/blob/main/wiki/images/scrum-methodology.png)
+
 **Table of contents:**
 
 1. [Sprints summary](https://github.com/JoanPalau/lo-mercat/wiki/Scrum-Methodology#1-sprints-summary)
