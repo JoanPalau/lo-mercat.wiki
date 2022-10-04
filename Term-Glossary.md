@@ -1,4 +1,4 @@
-*User types*
+# User types
 * Superadmin
 * Farmer
 * Customer
