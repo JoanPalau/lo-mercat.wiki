@@ -1,9 +1,13 @@
 # Roles
 **Developers**
+* Cristian
+* Joasep Mª
 
-**Product Owner**
+**Product Owners**
+* Didac
 
 **Scrum Master**
+* Joan
 
 # Sprint planning
 
