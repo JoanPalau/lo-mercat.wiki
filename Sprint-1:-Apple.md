@@ -38,9 +38,9 @@ Brief summary
 </details>
 
 <details>
+<summary>
 
 ## 07/10/2022
-
 </summary>
 
 ### Overall feeling
