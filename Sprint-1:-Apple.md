@@ -1,7 +1,9 @@
 # Roles
 **Developers**
 * Cristian
-* Joasep Mª
+* Didac
+* Joan
+* Josep Mª
 
 **Product Owners**
 * Didac
@@ -21,6 +23,21 @@
 <summary>
 
 ## 06/10/2022
+
+</summary>
+
+### Overall feeling
+Brief summary
+### Tasks completed
+* t1
+* t2
+### Issues
+* i1
+* i2
+
+</details>
+
+## 07/10/2022
 
 </summary>
 
