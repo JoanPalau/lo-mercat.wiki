@@ -22,25 +22,37 @@
 <details>
 <summary>
 
-## 06/10/2022
+## 10/10/2022
 
 </summary>
 
 ### Overall feeling
-Brief summary
+The team effort looks great.
+
+Although no sprint planning has been held yet, we are aiming to do so on 11/10.
+
+User stories are being refined.
+
+Basic app data UML has been completed.
+
+Paper prototypes of the screens are being produced.
 ### Tasks completed
-* t1
-* t2
+* Selected a technology to develop the app.
+* Joan: Initial project setup with Next.js
+* Cristian, Didac and Josep Mº: Getting Started Rect.js
+* Josep Mª shared information reagading React.js.
 ### Issues
-* i1
-* i2
+* Warning related with plugin integration -> use next-compose-plugins
+* No experience using react -> Joan has done a basic  React workshop after the daily meeting
+* Joan will not assist the 19/10 as he's on a business travel that day -> Josep Mª will handle the daily meeting
+* Cristian will not be in Spain from 26/10 to the 30/10 -> He will recieve the presentation via Whatsapp. All team will come earlier the 31st in order to practice the presentation
 
 </details>
 
 <details>
 <summary>
 
-## 07/10/2022
+## 11/10/2022
 </summary>
 
 ### Overall feeling
