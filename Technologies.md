@@ -9,36 +9,36 @@ In a scale from 0 to 5, mark your knowladge about the specific technology listed
 **Programming languages**
 | Technology    | Joan | Didac | Josep Mª  | Cristian | **Total** |
 |---------------|------|-------|-----------|----------|-----------|
-| Dart          |   1   |   3    |     5      |     0     |     9     |
-| Java          |   5   |   3    |     5      |     4     |    17     |
-| JavaScript    |   5   |   1    |     3      |     3     |    12     |
-| Kotlin        |   1   |   2    |     2      |     1     |     6     |
-| Python        |   3   |   5    |     5      |     3     |    16     |
-| TypeScript    |   4   |   1    |     2      |     1     |     8     |
+| Dart          |   1   |   3    |     5      |     0     |     **9**    |
+| Java          |   5   |   3    |     5      |     4     |    **17**     |
+| JavaScript    |   5   |   1    |     3      |     3     |    **12**     |
+| Kotlin        |   1   |   2    |     2      |     1     |     **6**     |
+| Python        |   3   |   5    |     5      |     3     |    **16**     |
+| TypeScript    |   4   |   1    |     2      |     1     |     **8**     |
 
 
 **Back-end**
 | Technology    | Joan | Didac | Josep Mª  | Cristian | **Total** |
 |---------------|------|-------|-----------|----------|-----------|
-| Django-rest   |   2   |   4    |     5      |     0     |    11     |
-| Deno          |   1   |   0    |     0      |     0     |     1     |
-| Flask         |   3   |   2    |     2      |     0     |     7     |
-| Node          |   1   |   2    |     0      |     1     |     4     |
-| Spring        |   4   |   3    |     1      |     3     |    11     |
-| OpenApi       |   3   |   0    |     0      |     0     |     3     |
-| noSQL         |   2   |   3    |     2      |     1     |     8     |
-| SQL           |   4   |   4    |     4      |     3     |    15     |
+| Django-rest   |   2   |   4    |     5      |     0     |    **11**     |
+| Deno          |   1   |   0    |     0      |     0     |     **1**     |
+| Flask         |   3   |   2    |     2      |     0     |     **7**     |
+| Node          |   1   |   2    |     0      |     1     |     **4**     |
+| Spring        |   4   |   3    |     1      |     3     |    **11**     |
+| OpenApi       |   3   |   0    |     0      |     0     |     **3**     |
+| noSQL         |   2   |   3    |     2      |     1     |     **8**     |
+| SQL           |   4   |   4    |     4      |     3     |    **15**     |
 
 **Front-end**
 | Technology    | Joan | Didac | Josep Mª  | Cristian | **Total** |
 |---------------|-------|--------|------------|-----------|-----------|
-| Android       |   1   |    1   |     1      |     2     |     5     |
-| Angular       |   3   |    0   |     2      |     1     |     6     |
-| Flutter       |   0   |    4   |     5      |     1     |    10     |
-| Ionic         |   0   |    0   |     0      |     0     |     0     |
-| React         |   4   |    0   |     1      |     1     |     6     |
-| Vue.js        |   0   |    0   |     0      |     2     |     2     |
-| Atomic design |   4   |    2   |     0      |     0     |     6     |
+| Android       |   1   |    1   |     1      |     2     |     **5**     |
+| Angular       |   3   |    0   |     2      |     1     |     **6**     |
+| Flutter       |   0   |    4   |     5      |     1     |    **10**     |
+| Ionic         |   0   |    0   |     0      |     0     |     **0**     |
+| React         |   4   |    0   |     1      |     1     |     **6**     |
+| Vue.js        |   0   |    0   |     0      |     2     |     **2**     |
+| Atomic design |   4   |    2   |     0      |     0     |     **6**     |
 
 # Chosen technologies
 The stack of technologies chosen is the following:
