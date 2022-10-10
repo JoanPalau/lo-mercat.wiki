@@ -1,3 +1,5 @@
+![Team members](https://github.com/JoanPalau/lo-mercat/blob/dev/wiki/images/team-photo.jpg "Team members")
+
 # Team Members
 * Joan
 * Didac
