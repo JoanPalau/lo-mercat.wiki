@@ -17,7 +17,7 @@
 # Team Scrum Theme
 After a small discussion, the team has agreed to name their sprints after diferent fruits and vegetables, following the app theme.
 
-# Conflic management
+# Conflict management
 * Be open with the rest and **communicate**!
 * If there's an emergency use the team communication channels
 * If you are going to miss a deadline, there's no hash, but inform the rest as soon as possible.
