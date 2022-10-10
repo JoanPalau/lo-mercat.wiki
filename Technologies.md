@@ -42,9 +42,9 @@ In a scale from 0 to 5, mark your knowladge about the specific technology listed
 
 # Chosen technologies
 The stack of technologies chosen is the following:
-* **React** : Joan gave a React workshop using the Atomic Design approach to the other team members.
-Cristian completed the getting started of React.
-Didac completed the getting started of React.
-Josep Mª completed the getting started of React. 
-* **Next.js** : Joan suggested using Next.js, as it interfaces well with React and Typescript.
-None of the team members were familiar with this technology, but seeing the great potential, the team was convinced to use it.
+* **React** : *Joan gave a React workshop using the Atomic Design approach to the other team members.
+*Cristian completed the getting started of React.
+*Didac completed the getting started of React.
+*Josep Mª completed the getting started of React. 
+* **Next.js** : *Joan suggested using Next.js, as it interfaces well with React and Typescript.
+*None of the team members were familiar with this technology, but seeing the great potential, the team was convinced to use it.
