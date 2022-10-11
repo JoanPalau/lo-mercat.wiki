@@ -1,4 +1,4 @@
-![Team members](https://github.com/JoanPalau/lo-mercat/blob/dev/wiki/images/team-photo.jpg "Team members")
+![Team members](https://github.com/JoanPalau/lo-mercat/blob/main/wiki/images/foto_grupo_meinf.jpg "Team members")
 
 # Team Members
 * Joan
