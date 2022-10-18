@@ -90,13 +90,19 @@ Brief summary
 </summary>
 
 ### Overall feeling
-Brief summary
+There have been advancements regarding the AdminJS panel for the SuperAdmin and the Initial backend setup.
+
 ### Tasks completed
-* t1
-* t2
+* [#75](https://github.com/JoanPalau/lo-mercat/issues/75)
+* [#76](https://github.com/JoanPalau/lo-mercat/issues/76)
+* [#78](https://github.com/JoanPalau/lo-mercat/issues/78)
+
 ### Issues
-* i1
-* i2
+* The team is not using the project board. They have been warned about using it.
+* Cristian cannot start the project. Didac will help him after the daily meeting.
+* Dev branch is not working. New issue created [#81](https://github.com/JoanPalau/lo-mercat/issues/81)
+* Dev branch is not the default branch. Joan will update the github repository setup.
+* Didac experienced an issue regarding the CSS files. Created bug issue [#79](https://github.com/JoanPalau/lo-mercat/issues/79)
 
 </details>
 
@@ -107,13 +113,18 @@ Brief summary
 </summary>
 
 ### Overall feeling
-Brief summary
+The project infrastructure is looking great.
+
+We need to develop more visual designs and get more people to start implementing the actual application.
+
 ### Tasks completed
-* t1
-* t2
+* [#69](https://github.com/JoanPalau/lo-mercat/issues/69)
+* [#81](https://github.com/JoanPalau/lo-mercat/issues/81)
+* [#79](https://github.com/JoanPalau/lo-mercat/issues/79)
+* [#84](https://github.com/JoanPalau/lo-mercat/issues/84)
 ### Issues
-* i1
-* i2
+* Cristian has not been able to start the project yet
+* The Admin.js panel has been developed in a wrong folder structure. Joan will create a new bug to address that during the sprint.
 
 </details>
 
