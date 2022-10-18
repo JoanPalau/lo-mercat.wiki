@@ -56,13 +56,16 @@ Paper prototypes of the screens are being produced.
 </summary>
 
 ### Overall feeling
-Brief summary
+Minor progress with the landing page task.
+
+The application overview is completed. Visual designs are still pending.
+
 ### Tasks completed
-* t1
-* t2
+None
 ### Issues
-* i1
-* i2
+* The team is a bit unfamiliar with the "frontend part". Joan will try to support more the team with his knowladge.
+* Cristian's project is still not working. He has been given some instructions in order to start the project using npm.
+* Some team members have used yarn insted of npm. Created issue [#84](https://github.com/JoanPalau/lo-mercat/issues/84)
 
 </details>
 
