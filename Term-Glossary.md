@@ -1,11 +1,16 @@
+# Application
+* **Landing page**: first page where the user navigates to the webpage or opens the app.
+* **Home page**: page where the user lands after loging into the page
+
 # Places
 * **Farmer's market** or **market**: open air market where fruits and vegetables are sold.
 * **Stand**: region of the farmer's market where a farmer is selling his products.
 
 # User types
-* Superadmin
-* Farmer
-* Customer
+* **Superadmin**
+* **Administrator**
+* **Farmer**
+* **Customer**
 
 # UML and Object structure
 * **Purchase**: Information about a Purchase flow. A Purchase is composed of multiple orders to farmers.
