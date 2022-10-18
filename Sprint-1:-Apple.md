@@ -56,8 +56,6 @@ Paper prototypes of the screens are being produced.
 </summary>
 
 ### Overall feeling
-Minor progress with the landing page task.
-
 The application overview is completed. Visual designs are still pending.
 
 ### Tasks completed
@@ -76,13 +74,13 @@ None
 </summary>
 
 ### Overall feeling
-Brief summary
+Minor progress with the landing page task.
+
+Some visual designs have been presented to the team, more designs are being drawn.
 ### Tasks completed
-* t1
-* t2
+None
 ### Issues
-* i1
-* i2
+None
 
 </details>
 
