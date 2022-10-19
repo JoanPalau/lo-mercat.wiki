@@ -139,3 +139,27 @@ We need to develop more visual designs and get more people to start implementing
 </details>
 
 
+<details>
+<summary>
+
+## 19/10/2022
+</summary>
+
+### Overall feeling
+The project infrastructure is now ready for development!
+
+We can now start working on oauth and the frontend work as well as start implementing the application.
+
+### Tasks completed
+* [#75](https://github.com/JoanPalau/lo-mercat/issues/75)
+* [#76](https://github.com/JoanPalau/lo-mercat/issues/76)
+* [#86](https://github.com/JoanPalau/lo-mercat/issues/86)
+* [#87](https://github.com/JoanPalau/lo-mercat/issues/87)
+### Issues
+* Didac has been working on OAuth and has had problems with TypeScript
+* Josep Maria has had a docker sprint and is drowning in docker knowledge
+* Joan is in Madrid today, Josep Maria has taken over
+* Cristian has been working on the frontend
+
+</details>
+
