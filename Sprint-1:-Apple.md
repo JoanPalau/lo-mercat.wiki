@@ -23,15 +23,17 @@ The team agreed to work on the initial infrastructure to do automatic deployment
 
 
 # Sprint review
+Will be held from 18:00-19:00h the 31/10/2022.
 
 # Sprint retrospective
+Will be held 31/10/2022 after the Sprint Review presentation held at 18:00h.
 
 # Daily meetings
 
 <details>
 <summary>
 
-## 10/10/2022
+## 10/10/2022 - Confidence: High
 
 </summary>
 
@@ -61,7 +63,7 @@ Paper prototypes of the screens are being produced.
 <details>
 <summary>
 
-## 11/10/2022
+## 11/10/2022 - Confidence: High
 </summary>
 
 ### Overall feeling
@@ -79,7 +81,7 @@ None
 <details>
 <summary>
 
-## 12/10/2022
+## 12/10/2022 - Confidence: Medium
 </summary>
 
 ### Overall feeling
@@ -96,7 +98,7 @@ None
 <details>
 <summary>
 
-## 17/10/2022
+## 17/10/2022 - Confidence: Medium
 </summary>
 
 ### Overall feeling
@@ -119,7 +121,7 @@ There have been advancements regarding the AdminJS panel for the SuperAdmin and 
 <details>
 <summary>
 
-## 18/10/2022
+## 18/10/2022- Confidence: Medium
 </summary>
 
 ### Overall feeling
@@ -142,7 +144,7 @@ We need to develop more visual designs and get more people to start implementing
 <details>
 <summary>
 
-## 19/10/2022
+## 19/10/2022 - Confidence: Medium
 </summary>
 
 ### Overall feeling
@@ -160,6 +162,68 @@ We can now start working on oauth and the frontend work as well as start impleme
 * Josep Maria has had a docker sprint and is drowning in docker knowledge
 * Joan is in Madrid today, Josep Maria has taken over
 * Cristian has been working on the frontend
+
+</details>
+
+<details>
+<summary>
+
+## 24/10/2022 - Confidence: Low
+</summary>
+
+### Overall feeling
+Unless we finish the next-auth part, we won't be able to show anything SIGNIFICAT related to the app during the Sprint review, as the other parts are more back-end related and not of KEY interest to potential clients.
+
+### Tasks completed
+* [#X]()
+
+### Issues
+* Cristian has been working in tasks not included into the Sprint - No further action for now, we won't modify the Sprint scope
+* next-auth still not working- Josep Maria and Joan will try to help Didac once they finish their tasks
+
+</details>
+
+<details>
+<summary>
+
+## 25/10/2022 - Confidence: Medium
+</summary>
+
+### Overall feeling
+The next-auth plugin is now working, and we will be able to demonstrate user sing-in based on roles. This is great but, not optimal. The task has delayed further progress in other sections.
+
+### Tasks completed
+* [#X]()
+* [#X]()
+
+### Issues
+* Merging the backend "feature" branch - Josep maria and Didac are working on it
+
+</details>
+
+<details>
+<summary>
+
+## 26/10/2022 - Confidence: Medium
+</summary>
+
+### Overall feeling
+This was the last daily of the Sprint and although I don't feel we manage to acomplish all the goals we had set, we managed to successfully configure and finish the first user stories, therefore delivering value in the same Sprint we had to architect all the project.
+
+### Tasks completed
+* [#63](https://github.com/JoanPalau/lo-mercat/issues/63)
+
+### Issues
+* Cristian is away as he stated before.
+* The team has "virtualy" stopped the sprint coding development as some tasks related with management needed to be fullfilled.
+
+### To de done
+* Joan will finish the project wiki documentation
+* Joan will do some preparations for the next Scrum Master
+* Josep Maria will prepare the costs
+* Joan will do an estimation of the costs of running the infrastructure on GCP
+* Joan will distribute the presentation to be done during the Sprint Review
+* A rehersal will be done the 31/10/2022 arround 16:30-17:00h
 
 </details>
 
