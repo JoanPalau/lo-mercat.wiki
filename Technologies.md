@@ -41,18 +41,43 @@ In a scale from 0 to 5, mark your knowladge about the specific technology listed
 | Atomic design |   4   |    2   |     0      |     0     |     **6**     |
 
 # Chosen technologies
-The stack of technologies chosen is the following:
-## React
-1. Joan gave a React workshop using the Atomic Design approach to the other team members.
-2. Cristian completed the getting started of React.
-3. Didac completed the getting started of React.
-4. Josep Maria completed the getting started of React. 
+The stack of technologies chosen is the following and the actions taken in order to fully guarantee that the technology was good in order to develop the project.
 
 ## Next.js
-1. Josep Maria suggested using Next.js, as it interfaces well with React and Typescript, Joan supports the idea instantly.
-2. None of the team members were familiar with this technology, but seeing the great potential, the team was convinced to use it.
+Next.js is a React based framework that provides a complete solution for web development, not only taking care about the front-end side but also providing a complete api in order to develop the back-end of web aplications.
+
+**Actions taken**
+* Josep Maria suggested using Next.js and Joan supported the idea.
+* In order to boost the team knowleadge, all members completed the getting started course.
+* Investigate how to support auth. (Didac)
+* Investigate how to transform the web into a PWA. (Joan)
+* Investigate how to do custom css. (Joan)
+* Investigate a web-component library in order to have ready-to-use components. (Joan)
+
+### React
+React is a library that allows to do develop quickly modern UI interfaces. 
+
+**Actions taken**
+* Joan gave a React workshop to the other team members.
+* Joan gave a workshop to the other team members regarding Atomic Design.
+* Cristian, Didac and Josep Maria completed the getting started course of React.
+
+### Typescript
+TypeScript is a strongly typed programming language that builds on JavaScript, giving you better tooling at any scale.
+
+**Actions taken**
+* Investigate how to set up Typescript in Next.js.
 
 ## Prisma
+Prisma is a server-side library that helps developers read and write data to the database in an intuitive, efficient and safe way.
 
+**Actions taken**
+* Investigate how does this technology work. (Josep Maria)
+* Investigate how to set up Prisma in Next.js. (Josep Maria)
+* Josep Maria gave a quick introduction into the tech and provided the documentation for this technology.
 
 ## Postresql
+PostgreSQL is a powerful, open source object-relational database system.
+
+**Actions taken**
+Noa actions needed as all team members where familiar with the technology.
