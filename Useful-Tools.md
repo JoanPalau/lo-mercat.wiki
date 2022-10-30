@@ -13,6 +13,7 @@ Here you can find a set of links that the team finds useful in order to develop 
 # General tools
 * [Markdown table generator](https://www.tablesgenerator.com/markdown_tables)
 * [GIT flow basics](https://gfourmis.co/gitflow-sin-morir-en-el-intento/)
+* [UML Generation](https://plantuml.com/es/)
 
 # Scrum tools
 * [Estimating user stories](https://www.planitpoker.com)
