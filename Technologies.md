@@ -42,11 +42,17 @@ In a scale from 0 to 5, mark your knowladge about the specific technology listed
 
 # Chosen technologies
 The stack of technologies chosen is the following:
-* **React** : 
+## React
 1. Joan gave a React workshop using the Atomic Design approach to the other team members.
 2. Cristian completed the getting started of React.
 3. Didac completed the getting started of React.
 4. Josep Maria completed the getting started of React. 
-* **Next.js** : 
+
+## Next.js
 1. Josep Maria suggested using Next.js, as it interfaces well with React and Typescript, Joan supports the idea instantly.
 2. None of the team members were familiar with this technology, but seeing the great potential, the team was convinced to use it.
+
+## Prisma
+
+
+## Postresql
