@@ -1,3 +1,5 @@
+Here you can find a set of links that the team finds useful in order to develop the project and distribute the know-how among the team members.
+
 # Backend tools
 * [UML Generator]()
 * [Prisma documentation](https://www.prisma.io/docs/)
