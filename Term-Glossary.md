@@ -15,5 +15,3 @@
 * **Administrator**:  user type that allows to do the "Administrator's flow" defined task
 * **Farmer**: user type that allows to do the "Farmer's flow" defined tasks
 * **Customer**: user type that allows to do the "Customer's flow" defined task
-
-# UML and Object structure
