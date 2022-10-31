@@ -16,7 +16,7 @@ Here yo can find a sumary of the scrum events happening in the project and the l
 # 1. Sprints summary
 | Sprint # | Sprint name | Start date | Due date |
 |----------|-------------|------------|----------|
-|    1     | [Apple](https://www.example.com) |06/10/2022|30/10/2022|
+|    1     | [Apple](https://www.example.com) |06/10/2022|31/10/2022|
 |    2     |-------------|------------|----------|
 |    3     |-------------|------------|----------|
 |    4     |-------------|------------|----------|
