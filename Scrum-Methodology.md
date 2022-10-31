@@ -16,19 +16,22 @@ Here yo can find a sumary of the scrum events happening in the project and the l
 # 1. Sprints summary
 | Sprint # | Sprint name | Start date | Due date |
 |----------|-------------|------------|----------|
-|    1     | [Apple](https://www.example.com) |06/10/2022|31/10/2022|
-|    2     |-------------|------------|----------|
+|    1     | [Apple](https://github.com/JoanPalau/lo-mercat/wiki/Sprint-1:-Apple) |06/10/2022|31/10/2022|
+|    2     |[Strawberry](https://github.com/JoanPalau/lo-mercat/wiki/Sprint-2:-Strawberry)|01/11/2022|23/11/2022|
 |    3     |-------------|------------|----------|
 |    4     |-------------|------------|----------|
 
 # 2. Sprint plannings 
 Complete list of the different sprint plannings held or planned.
 * [10/10/2022](https://github.com/JoanPalau/lo-mercat/wiki/Sprint-1:-Apple#sprint-planning)
+* 02/11/2022 aprox
 
 # 3. Sprint retrospectives
 Complete list of the different sprint retrospectives held or planned.
 * [31/10/2022](https://github.com/JoanPalau/lo-mercat/wiki/Sprint-1:-Apple#sprint-retrospective)
+* 23/11/2022 aprox
 
-# 4. Sprint reviews
+# 4. Sprint
 Complete list of the different sprint retrospectives held or planned.
 * [31/10/2022](https://github.com/JoanPalau/lo-mercat/wiki/Sprint-1:-Apple#sprint-review)
+* 23/11/2022 aprox
