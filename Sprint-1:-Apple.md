@@ -29,13 +29,16 @@ Will be held from 18:00-19:00h the 31/10/2022.
 The Sprint retrospective was held the 02/11/2022.
 
 We used the following methodology in order to give our feedback in the retro:
+
 <img width="207" alt="image" src="https://user-images.githubusercontent.com/39682578/199587014-c246f52d-1436-41d9-932c-b4ed27bcd67b.png">
 
 The outcome of the retrospective was:
+
 <img width="407" alt="image" src="https://user-images.githubusercontent.com/39682578/199588922-7d8e28e3-803b-4425-be4f-439fed367cf1.png">
 <img width="386" alt="image" src="https://user-images.githubusercontent.com/39682578/199588991-da57b2b7-962e-4ebc-b803-9e20558ab98f.png">
 <img width="365" alt="image" src="https://user-images.githubusercontent.com/39682578/199589044-f3dee302-e4bb-4ed4-8ae2-2f5d2fea7e0b.png">
 <img width="385" alt="image" src="https://user-images.githubusercontent.com/39682578/199589081-9335b85a-d97b-445a-bad7-05de8ba00340.png">
+
 
 The key point for each category were:
 
