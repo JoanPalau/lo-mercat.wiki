@@ -19,7 +19,7 @@ Some stories where estimated using a fibonnaci pattern and following a partial d
 
 The team agreed to work on the initial infrastructure to do automatic deployments, the different user log ins and sign ups, the landing page and the different user's home page.
 
-<img width="955" alt="Sprint planning board" src="https://user-images.githubusercontent.com/39682578/196492949-f1c64c8f-944b-4bbe-be78-630485741a3c.png">
+<img width="955" alt="Sprint planning board" src="https://i.imgur.com/yTFQP2B.png">
 
 
 # Sprint review
