@@ -45,13 +45,13 @@ First daily meeting under a new scrum master. Really good feedback from our spri
 * Present the Gann Diagram to the teachers and save it on the wiki if not available
 
 ### To de done
-* #111
-* #110
-* #109
-* #108
-* #66
-* #63
-* #62
+* [#111](https://github.com/JoanPalau/lo-mercat/issues/111)
+* [#110](https://github.com/JoanPalau/lo-mercat/issues/110)
+* [#109](https://github.com/JoanPalau/lo-mercat/issues/109)
+* [#108](https://github.com/JoanPalau/lo-mercat/issues/108)
+* [#66](https://github.com/JoanPalau/lo-mercat/issues/66)
+* [#63](https://github.com/JoanPalau/lo-mercat/issues/63)
+* [#62](https://github.com/JoanPalau/lo-mercat/issues/62)
 
 </details>
 
