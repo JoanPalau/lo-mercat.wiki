@@ -28,3 +28,30 @@ Will be held from 18:00-19:00h the 23/11/2022.
 Will be held 24/11/2022 after the Sprint Review presentation held at 18:00h.
 
 # Daily meetings
+
+<details>
+<summary>
+
+## 7/11/2022 - Confidence: Medium
+</summary>
+
+### Overall feeling
+First daily meeting under a new scrum master. Really good feedback from our sprint review. We have a lot of work left to do. Keep improving, keep the progress running.
+
+### Tasks completed
+* Sync up with other subjects so we can focus on this one
+
+### Issues
+* Present the Gann Diagram to the teachers and save it on the wiki if not available
+
+### To de done
+* #111
+* #110
+* #109
+* #108
+* #66
+* #63
+* #62
+
+</details>
+
