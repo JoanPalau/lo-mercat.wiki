@@ -46,7 +46,35 @@ First daily meeting under a new scrum master. Really good feedback from our spri
 * Present the Gann Diagram to the teachers and save it on the wiki if not available
 
 ### To de done
+* [#121](https://github.com/JoanPalau/lo-mercat/issues/121)
+* [#126](https://github.com/JoanPalau/lo-mercat/issues/126)
 * [#114](https://github.com/JoanPalau/lo-mercat/issues/114)
+* [#125](https://github.com/JoanPalau/lo-mercat/issues/125)
+
+</details>
+
+<details>
+<summary>
+
+## 8/11/2022 - Confidence: Medium-High
+</summary>
+
+### Overall feeling
+Good feeling about our work. Very low friction high velocity development. The setup was very well done and now we are developing at a very high pace.
+
+### Tasks completed
+* Sync up with other subjects so we can focus on this one
+* [#115](https://github.com/JoanPalau/lo-mercat/issues/115)
+
+### Issues
+* [#121](https://github.com/JoanPalau/lo-mercat/issues/121)
+* [#114](https://github.com/JoanPalau/lo-mercat/issues/114)
+* [#125](https://github.com/JoanPalau/lo-mercat/issues/125)
+
+### To de done
+* [#128](https://github.com/JoanPalau/lo-mercat/issues/128)
+* [#129](https://github.com/JoanPalau/lo-mercat/issues/129)
+* [#121](https://github.com/JoanPalau/lo-mercat/issues/121)
 * [#111](https://github.com/JoanPalau/lo-mercat/issues/111)
 * [#110](https://github.com/JoanPalau/lo-mercat/issues/110)
 * [#109](https://github.com/JoanPalau/lo-mercat/issues/109)
@@ -56,4 +84,3 @@ First daily meeting under a new scrum master. Really good feedback from our spri
 * [#62](https://github.com/JoanPalau/lo-mercat/issues/62)
 
 </details>
-
