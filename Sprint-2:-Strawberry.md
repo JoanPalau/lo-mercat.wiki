@@ -65,11 +65,14 @@ Good feeling about our work. Very low friction high velocity development. The se
 ### Tasks completed
 * Sync up with other subjects so we can focus on this one
 * [#115](https://github.com/JoanPalau/lo-mercat/issues/115)
-
-### Issues
 * [#121](https://github.com/JoanPalau/lo-mercat/issues/121)
 * [#114](https://github.com/JoanPalau/lo-mercat/issues/114)
 * [#125](https://github.com/JoanPalau/lo-mercat/issues/125)
+
+
+### Issues
+No current issues other than a full list of tasks todo.
+
 
 ### To de done
 * [#128](https://github.com/JoanPalau/lo-mercat/issues/128)
