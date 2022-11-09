@@ -111,6 +111,9 @@ We have had to discuss how the new business model works
 
 
 ### New created Issues
-* TODO 
+* [#132](https://github.com/JoanPalau/lo-mercat/issues/132)
+* [#133](https://github.com/JoanPalau/lo-mercat/issues/133)
+* [#134](https://github.com/JoanPalau/lo-mercat/issues/134)
+* [#135](https://github.com/JoanPalau/lo-mercat/issues/135)
 
 </details>
