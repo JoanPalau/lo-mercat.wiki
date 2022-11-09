@@ -87,3 +87,30 @@ No current issues other than a full list of tasks todo.
 * [#62](https://github.com/JoanPalau/lo-mercat/issues/62)
 
 </details>
+
+
+## 9/11/2022 - Confidence: Medium
+</summary>
+
+### Overall feeling
+We have found a new market opportunity and we may pivot our project to approach cooperatives of Farmers. This is a very exciting opportunity. This puts into motion a set of refactors for the project.
+
+However, some members of the team are less motivated as they become more overwhelmed with too much work.
+The tasks to do from the previous Daily meeting have froze as we pivot on this refactor and we focus on the new interactive prototypes.
+
+### Tasks completed
+* Sync up with other subjects so we can focus on this one
+* [#130](https://github.com/JoanPalau/lo-mercat/issues/130)
+* [#131](https://github.com/JoanPalau/lo-mercat/issues/131)
+
+
+
+### Issues
+We need to create a new set of issues for the prototype application.
+We have had to discuss how the new business model works
+
+
+### New created Issues
+* TODO 
+
+</details>
