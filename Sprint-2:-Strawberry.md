@@ -119,3 +119,20 @@ We have had to discuss how the new business model works
 * [#135](https://github.com/JoanPalau/lo-mercat/issues/135)
 
 </details>
+
+## 14/11/2022 - Confidence: Medium
+</summary>
+
+### Overall feeling
+Overall feeling is mixed. On the one side we are kind of tired and with too much work on the backlog. On the other, we are progressing really well right now.
+
+### Tasks completed
+* [#137](https://github.com/JoanPalau/lo-mercat/issues/137)
+
+### To de done
+* [#132](https://github.com/JoanPalau/lo-mercat/issues/132)
+* [#133](https://github.com/JoanPalau/lo-mercat/issues/133)
+* [#134](https://github.com/JoanPalau/lo-mercat/issues/134)
+* [#135](https://github.com/JoanPalau/lo-mercat/issues/135)
+
+</details>
