@@ -88,6 +88,8 @@ No current issues other than a full list of tasks todo.
 
 </details>
 
+<details>
+<summary>
 
 ## 9/11/2022 - Confidence: Medium
 </summary>
