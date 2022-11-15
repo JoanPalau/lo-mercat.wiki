@@ -154,9 +154,10 @@ API work has advanced very quickly. The issue tracker is not advancing rapidly b
 ### Tasks created
 * [#139](https://github.com/JoanPalau/lo-mercat/issues/139)
 
-### Tasks completed
-
-### To de done
-
+### Good progress in 
+* [#133](https://github.com/JoanPalau/lo-mercat/issues/133)
+* [#122](https://github.com/JoanPalau/lo-mercat/issues/122)
+* [#120](https://github.com/JoanPalau/lo-mercat/issues/120)
+* [#119](https://github.com/JoanPalau/lo-mercat/issues/119)
 
 </details>
