@@ -120,6 +120,10 @@ We have had to discuss how the new business model works
 
 </details>
 
+
+<details>
+<summary>
+
 ## 14/11/2022 - Confidence: Medium
 </summary>
 
