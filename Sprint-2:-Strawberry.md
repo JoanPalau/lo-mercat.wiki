@@ -140,3 +140,23 @@ Overall feeling is mixed. On the one side we are kind of tired and with too much
 * [#135](https://github.com/JoanPalau/lo-mercat/issues/135)
 
 </details>
+
+<details>
+<summary>
+
+## 15/11/2022 - Confidence: Medium-High
+</summary>
+
+### Overall feeling
+Joan is not present today physically. He is at home working remotely and doing frontend work.
+API work has advanced very quickly. The issue tracker is not advancing rapidly because the issues were too general and there is a lot of backend work that needed to be done.
+
+### Tasks created
+* [#139](https://github.com/JoanPalau/lo-mercat/issues/139)
+
+### Tasks completed
+
+### To de done
+
+
+</details>
