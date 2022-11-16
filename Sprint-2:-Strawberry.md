@@ -163,3 +163,22 @@ API work has advanced very quickly. The issue tracker is not advancing rapidly b
 
 
 </details>
+
+
+<details>
+<summary>
+
+## 16/11/2022 - Confidence: Medium-High
+</summary>
+
+### Overall feeling
+Good overall feeling but overloaded with embedded systems class. Limit for development is monday, after that we will solely focus on presenting the product and our presentation. Joan has come back with good progress on the frontend.
+
+### Tasks created
+* TODO
+
+### Good progress in 
+* TODO
+
+
+</details>
