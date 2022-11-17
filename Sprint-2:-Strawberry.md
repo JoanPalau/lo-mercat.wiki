@@ -174,11 +174,20 @@ API work has advanced very quickly. The issue tracker is not advancing rapidly b
 ### Overall feeling
 Good overall feeling but overloaded with embedded systems class. Limit for development is monday, after that we will solely focus on presenting the product and our presentation. Joan has come back with good progress on the frontend.
 
-### Tasks created
-* TODO
+### Tasks completed
+* [#73](https://github.com/JoanPalau/lo-mercat/issues/73)
+* [#118](https://github.com/JoanPalau/lo-mercat/issues/118)
+* [#122](https://github.com/JoanPalau/lo-mercat/issues/122)
+* [#146](https://github.com/JoanPalau/lo-mercat/issues/146)
+* [#22](https://github.com/JoanPalau/lo-mercat/issues/22)
+* [#133](https://github.com/JoanPalau/lo-mercat/issues/133)
+* [#111](https://github.com/JoanPalau/lo-mercat/issues/111)
+
 
 ### Good progress in 
-* TODO
+* [#139](https://github.com/JoanPalau/lo-mercat/issues/139)
+* [#135](https://github.com/JoanPalau/lo-mercat/issues/135)
+* [#134](https://github.com/JoanPalau/lo-mercat/issues/134)
 
 
 </details>
