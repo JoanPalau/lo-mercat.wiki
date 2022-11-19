@@ -5,6 +5,9 @@ A simple app that aims to:
 * Connect with the new generations
 
 # Architecture
+Simplified architecture view:
+![alt text](https://i.imgur.com/sDRkUZC.png)
+Advanced architecture view
 ![alt text](https://i.imgur.com/5glDOlV.png)
 
 # Epic stories
