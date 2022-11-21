@@ -37,8 +37,21 @@ The outcome of the retrospective was:
 ![image](https://user-images.githubusercontent.com/39682578/203128641-18dd21e3-679a-4234-ad54-81c1211d9878.png)
 
 The key point for each category were:
+**Wind in our sails**
 
-# To do
+The main conclusions extracted from this section are that we chose the correct base technologies and that the base tooling, wiki and handling of the Scrum framework have been excellent which aligns with the feedback received during the sprint review. 
+
+**Beacons in the horizon **
+
+All the team agreed that the goals where to focus in the implementation of key features for the application and deliver the best product increment possible. 
+
+**Anchors holding us back**
+
+The main issue described by all team members was the lack of time to provide the best work possible and the chaos that was held during the initial phases of the project in the git branching system. 
+
+**Barriers ahead of us**
+
+The team here doubled down that one barrier we will be facing is the lack of time. Additionally the team commented on other smaller topics which we needed to focus on, the most important topic mentioned there was the “technical debt” carried from Sprint 1 which proved to be a huge development impediment. 
 
 
 # Daily meetings
