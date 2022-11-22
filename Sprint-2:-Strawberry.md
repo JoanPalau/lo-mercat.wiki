@@ -54,7 +54,7 @@ First daily meeting under a new scrum master. Really good feedback from our spri
 </details>
 
 <details>
-<summary>npm i --save-dev @types/bcrypt
+<summary>
 
 ## 8/11/2022 - Confidence: Medium-High
 </summary>
