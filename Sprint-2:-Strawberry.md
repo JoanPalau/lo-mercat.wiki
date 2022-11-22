@@ -47,14 +47,14 @@ First daily meeting under a new scrum master. Really good feedback from our spri
 
 ### To de done
 * [#121](https://github.com/JoanPalau/lo-mercat/issues/121)
-* [#126](https://github.com/JoanPalau/lo-mercat/issues/126)
+* [#126](https://github.com/JoanPalau/lo-mercat/issues/126)npm i --save-dev @types/bcrypt
 * [#114](https://github.com/JoanPalau/lo-mercat/issues/114)
 * [#125](https://github.com/JoanPalau/lo-mercat/issues/125)
 
 </details>
 
 <details>
-<summary>
+<summary>npm i --save-dev @types/bcrypt
 
 ## 8/11/2022 - Confidence: Medium-High
 </summary>
@@ -189,5 +189,30 @@ Good overall feeling but overloaded with embedded systems class. Limit for devel
 * [#135](https://github.com/JoanPalau/lo-mercat/issues/135)
 * [#134](https://github.com/JoanPalau/lo-mercat/issues/134)
 
+
+</details>
+
+
+<details>
+<summary>
+
+## 22/11/2022 - Confidence: Medium
+</summary>
+
+### Overall feeling
+Mixed overall feeling. Too much work from other subjects has prevented us from really working on Lo-Mercat. Joan is not here today.
+We will polish internazionalization, the mocks, the income report and other documents.
+
+### Tasks completed
+* [#100](https://github.com/JoanPalau/lo-mercat/issues/100)
+* [#66](https://github.com/JoanPalau/lo-mercat/issues/66)
+* [#115](https://github.com/JoanPalau/lo-mercat/issues/115)
+* [#120](https://github.com/JoanPalau/lo-mercat/issues/120)
+* [#139](https://github.com/JoanPalau/lo-mercat/issues/139)
+* [#132](https://github.com/JoanPalau/lo-mercat/issues/132)
+* [#134](https://github.com/JoanPalau/lo-mercat/issues/134)
+* [#110](https://github.com/JoanPalau/lo-mercat/issues/110)
+* [#109](https://github.com/JoanPalau/lo-mercat/issues/109)
+* [#53](https://github.com/JoanPalau/lo-mercat/issues/53)
 
 </details>
