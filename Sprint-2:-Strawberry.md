@@ -47,7 +47,7 @@ First daily meeting under a new scrum master. Really good feedback from our spri
 
 ### To de done
 * [#121](https://github.com/JoanPalau/lo-mercat/issues/121)
-* [#126](https://github.com/JoanPalau/lo-mercat/issues/126)npm i --save-dev @types/bcrypt
+* [#126](https://github.com/JoanPalau/lo-mercat/issues/126)
 * [#114](https://github.com/JoanPalau/lo-mercat/issues/114)
 * [#125](https://github.com/JoanPalau/lo-mercat/issues/125)
 
