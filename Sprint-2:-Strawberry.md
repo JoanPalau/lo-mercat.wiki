@@ -25,7 +25,18 @@ The team agreed to fix the issues of the previous sprint and focus on churning t
 Will be held from 18:00-19:00h the 23/11/2022.
 
 # Sprint retrospective
-Will be held 24/11/2022 after the Sprint Review presentation held at 18:00h.
+
+Things to improve on, classified by each person:
+
+<img width="955" alt="" src="https://i.imgur.com/Klwd0ue.jpeg">
+
+Prioritary things to fix, agreed on by everyone:
+
+<img width="955" alt="" src="https://i.imgur.com/wM17ZYi.jpg">
+
+Tasks, agreed with the teacher and assigned to each person:
+
+<img width="955" alt="" src="https://imgur.com/a/RzEHxmf">
 
 # Daily meetings
 
