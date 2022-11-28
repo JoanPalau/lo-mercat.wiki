@@ -23,7 +23,7 @@ From the general Flows we decide to asign:
 *Authentication Flow: Josep Maria
 
 # Sprint review
-Will be held from 19:00-20:00h the 28/11/2022.
+Was held from 19:00-20:00h the 28/11/2022.
 
 We decide to decrease the changes regarding the technologies. Do not change anything relevant to the code the week before delivery. In order to increase productivity we decide to incorporate work from home & pair programing to the methodology of the team workflow.
 
