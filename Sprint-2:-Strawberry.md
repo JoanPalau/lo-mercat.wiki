@@ -216,3 +216,23 @@ We will polish internazionalization, the mocks, the income report and other docu
 * [#53](https://github.com/JoanPalau/lo-mercat/issues/53)
 
 </details>
+
+<details>
+<summary>
+
+## 23/11/2022 - Confidence: Medium - Low
+</summary>
+
+### Overall feeling
+Rushing work towards the end of the second sprint. Work from home today. Overall feeling is not that great.
+
+### Tasks completed
+* [#119](https://github.com/JoanPalau/lo-mercat/issues/119)
+* [#116](https://github.com/JoanPalau/lo-mercat/issues/116)
+* [#147](https://github.com/JoanPalau/lo-mercat/issues/147)
+* [#41](https://github.com/JoanPalau/lo-mercat/issues/41)
+* [#63](https://github.com/JoanPalau/lo-mercat/issues/63)
+* [#65](https://github.com/JoanPalau/lo-mercat/issues/65)
+* [#73](https://github.com/JoanPalau/lo-mercat/issues/73)
+
+</details>
