@@ -18,7 +18,7 @@ Here yo can find a sumary of the scrum events happening in the project and the l
 |----------|-------------|------------|----------|
 |    1     | [Apple](https://github.com/JoanPalau/lo-mercat/wiki/Sprint-1:-Apple) |06/10/2022|31/10/2022|
 |    2     |[Strawberry](https://github.com/JoanPalau/lo-mercat/wiki/Sprint-2:-Strawberry)|01/11/2022|23/11/2022|
-|    3     |-------------|24/11/2022|----------|
+|    3     |[Pineapple](https://github.com/JoanPalau/lo-mercat/wiki/Sprint-3:-Pineapple)|24/11/2022|----------|
 |    4     |-------------|------------|----------|
 
 # 2. Sprint plannings 
