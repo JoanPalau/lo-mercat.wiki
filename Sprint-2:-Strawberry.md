@@ -36,7 +36,7 @@ Prioritary things to fix, agreed on by everyone:
 
 Tasks, agreed with the teacher and assigned to each person:
 
-<img width="955" alt="" src="https://imgur.com/a/RzEHxmf">
+<img width="955" alt="" src="https://i.imgur.com/uFTgqZV.jpeg">
 
 # Daily meetings
 
