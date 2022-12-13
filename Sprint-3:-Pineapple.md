@@ -34,11 +34,12 @@ Will be held 24/11/2022 after the Sprint Review presentation held at 18:00h.
 
 <details>
 <summary>
-
-## 12/12/2022 - Confidence: Low
-
+## Week 12/12/2022 - 14/12/2022
 </summary>
-
+<details>
+<summary>
+### 12/12/2022 - Confidence: Low
+</summary>
 ### Overall feeling
 We will try a new methodology by working from home in order to increase productivity. There's a lot of work to do but the team is confident about getting ready for the sprint.
 
@@ -56,6 +57,5 @@ We will try a new methodology by working from home in order to increase producti
 * [#125](https://github.com/JoanPalau/lo-mercat/issues/125)
 
 </details>
-
-<details>
+</details>
 
