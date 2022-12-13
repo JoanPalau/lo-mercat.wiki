@@ -29,3 +29,27 @@ We decide to decrease the changes regarding the technologies. Do not change anyt
 
 # Sprint retrospective
 Will be held 24/11/2022 after the Sprint Review presentation held at 18:00h.
+
+## 12/12/2022 - Confidence: Low
+</summary>
+
+### Overall feeling
+We will try a new methodology by working from home in order to increase productivity. There's a lot of work to do but the team is confident about getting ready for the sprint.
+
+### Tasks completed
+* Sync up with other subjects so we can focus on this one
+* [#115](https://github.com/JoanPalau/lo-mercat/issues/115)
+
+### Issues
+* Present the Gann Diagram to the teachers and save it on the wiki if not available
+
+### To de done
+* [#121](https://github.com/JoanPalau/lo-mercat/issues/121)
+* [#126](https://github.com/JoanPalau/lo-mercat/issues/126)
+* [#114](https://github.com/JoanPalau/lo-mercat/issues/114)
+* [#125](https://github.com/JoanPalau/lo-mercat/issues/125)
+
+</details>
+
+<details>
+<summary>
