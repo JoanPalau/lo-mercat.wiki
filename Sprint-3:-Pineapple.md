@@ -31,9 +31,12 @@ We decide to decrease the changes regarding the technologies. Do not change anyt
 Will be held 24/11/2022 after the Sprint Review presentation held at 18:00h.
 
 # Daily meetings
+
 <details>
 <summary>
+
 ## 12/12/2022 - Confidence: Low
+
 </summary>
 
 ### Overall feeling
