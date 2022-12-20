@@ -103,7 +103,9 @@ Everyone have his own issues assigned so we have to keep working on it, we will 
 * [#151](https://github.com/JoanPalau/lo-mercat/issues/151)
 * [#59](https://github.com/JoanPalau/lo-mercat/issues/59)
 * [#64](https://github.com/JoanPalau/lo-mercat/issues/64)
+
 And with the feedback of professor we will increase our efforts on the notifications:
+
 * [#150](https://github.com/JoanPalau/lo-mercat/issues/150)
 
 
