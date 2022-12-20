@@ -91,6 +91,62 @@ We will try a new methodology by working from home in order to increase producti
 
 </details>
 
+</details>
+
+<details>
+<summary>
+
+## Week 19/12/2022 - 21/12/2022
+
+</summary>
+<details>
+<summary>
+
+### 19/12/2022 - Confidence: Medium
+
+</summary>
+
+#### Overall feeling
+We will stop open new fronts, and focuse on finish the current issues, and we get in mind finish all the issues on christmas.
+
+#### Tasks completed
+* [#33](https://github.com/JoanPalau/lo-mercat/issues/33)
+* [#68](https://github.com/JoanPalau/lo-mercat/issues/68)
+* [#138](https://github.com/JoanPalau/lo-mercat/issues/138)
+* [#99](https://github.com/JoanPalau/lo-mercat/issues/99)
+
+#### To de done
+* [#150](https://github.com/JoanPalau/lo-mercat/issues/150)
+* [#152](https://github.com/JoanPalau/lo-mercat/issues/152)
 
 </details>
+
+<details>
+<summary>
+
+### 20/12/2022 - Confidence: Low
+
+</summary>
+
+#### Overall feeling
+We will try a new methodology by working from home in order to increase productivity. There's a lot of work to do but the team is confident about getting ready for the sprint.
+
+#### Tasks completed
+* Sync up with other subjects so we can focus on this one
+* [#115](https://github.com/JoanPalau/lo-mercat/issues/115)
+
+#### Issues
+* Present the Gann Diagram to the teachers and save it on the wiki if not available
+
+#### To de done
+* [#121](https://github.com/JoanPalau/lo-mercat/issues/121)
+* [#126](https://github.com/JoanPalau/lo-mercat/issues/126)
+* [#114](https://github.com/JoanPalau/lo-mercat/issues/114)
+* [#125](https://github.com/JoanPalau/lo-mercat/issues/125)
+
+</details>
+
+
+</details>
+
 
