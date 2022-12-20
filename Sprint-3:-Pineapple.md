@@ -14,7 +14,7 @@
 # Sprint planning
 The Sprint planning was held the 28/11/2022.
 
-<img width="955" alt="" src="https://imgur.com/a/Xf0ZgxC">
+<img width="955" alt="" src="https://imgur.com/gallery/baZCh15">
 
 Fix Current unfinshed flows & features.
 
