@@ -86,6 +86,29 @@ We have created an entire backlog.
 
 </details>
 
+<details>
+<summary>
+
+### 29/11/2022 - Confidence: Medium
+
+</summary>
+
+#### Overall feeling
+We will try to do our best this week in order to have the next one free for work on other subjects. So we start with a lot of issues but we trust we will have almost done.
+#### Tasks completed
+* [#19](https://github.com/JoanPalau/lo-mercat/issues/19) -> Reviewed an finished
+
+#### To de done
+Everyone have his own issues assigned so we have to keep working on it, we will focuse on the issues:
+* [#151](https://github.com/JoanPalau/lo-mercat/issues/151)
+* [#59](https://github.com/JoanPalau/lo-mercat/issues/59)
+* [#64](https://github.com/JoanPalau/lo-mercat/issues/64)
+And with the feedback of professor we will increase our efforts on the notifications:
+* [#150](https://github.com/JoanPalau/lo-mercat/issues/150)
+
+
+</details>
+
 </details>
 
 
@@ -114,7 +137,7 @@ We will try a new methodology by working from home in order to increase producti
 
 #### To de done
 * [#67](https://github.com/JoanPalau/lo-mercat/issues/67)
-* [#60](https://github.com/JoanPalau/lo-mercat/issues/60
+* [#60](https://github.com/JoanPalau/lo-mercat/issues/60)
 
 </details>
 
