@@ -31,6 +31,7 @@ We decide to decrease the changes regarding the technologies. Do not change anyt
 
 # Sprint retrospective
 Will be held 24/11/2022 after the Sprint Review presentation held at 18:00h.
+<img width="955" alt="Sprint planning board" src="https://imgur.com/a/baZCh15">
 
 # Daily meetings
 
